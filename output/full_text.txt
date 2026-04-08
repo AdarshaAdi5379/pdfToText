@@ -1,0 +1,1873 @@
+===== PAGE 1 =====
+
+Government of Karnataka
+
+MATTIE MLATIUCS
+
+Text cum Workloolk
+(Revised)
+oon tite de
+
+English #iledram
+
+Se
+
+1s* Standard
+Part 1
+
+Karnataka Text Book Society (R.)
+6th Cross, Malleshwaram,
+Bengaluru-560 003.
+
+
+===== PAGE 2 =====
+
+The Textbook Society, Karnataka has been engaged in producing
+new textbooks according to the new syllabi which in turn are designed on
+NCF — 2005 since June 2010. Textbooks are prepared in 12 languages;
+seven of them serve as the media of instruction. From standard 1 to
+4 there is the EVS, mathematics and 5th to 10th there are three core
+subjects namely mathematics, science and social science.
+
+NCF — 2005 has a number of special features and they are:
+
+° connecting knowledge to life activities
+
+° learning to shift from rote methods
+
+° enriching the curriculum beyond textbooks
+
+° learning experiences for the construction efKnowledge
+
+° making examinations flexible and ifftesrating them with
+classroom experiences
+
+° caring concerns within the@oerffe policy of the country
+
+e make education relevantfo-the ffesent and future needs.
+
+° softening the subject Mndauts integrated knowledge and
+the joy of learning os
+
+° the child is the constru@tor of knowledge
+
+The new books are Goduced based on three fundamental
+approaches namely. fonStructive approach, Spiral approach and
+Integrated approach’)
+
+The learner is\encouraged to think, engage in activities, master
+skills and competencies. The materials presented in these books are
+integrated with values. The new books are not examination oriented
+in their nature. On the other hand, they help the learner in the total
+development of his/her personality, thus help him/her become a
+healthy member of a healthy society and a productive citizen of this
+great country, India.
+
+Mathematics is essential in the study of various subjects and in
+real life. NCF 2005 proposes moving away from complete calculations,
+construction of a framework of concepts, relate mathematics to real
+life experiences and cooperative learning.
+
+===== PAGE 3 =====
+
+Many students have a maths phobia and in order to help them
+overcome this phobia, jokes, puzzles, riddles, stories and games have
+been included in textbooks. Each concept is introduced through an
+activity or an interesting story at the primary level. The contributions
+of great Indian mathematicians are mentioned at appropriate places.
+
+The Textbook Society expresses grateful thanks to the
+chairpersons, writers, scrutinisers, artists, staff of DIETs and CTEs
+and the members of the Editorial Board and printers in helping the
+Textbook Society in producing these textbooks.
+
+G. S. Mudambadithaya Nagendra Kumar
+Coordinator Managing Director
+Curriculum Revision and Textbook Karnataka Textbook Society (R.)
+Preparation Bengal@ny Karnataka
+Karnataka Textbook Society (R.) Xs
+Bengaluru, Karnataka No)
+
+OLY
+i
+Oe
+a
+<O
+&
+~~
+
+iii
+
+===== PAGE 4 =====
+
+Chairperson’s note to teachers
+
+This First Standard Mathematics Textbook is prepared according to
+the revised syllabus based on NCF, 2005. The basic feature highlighted
+in NCF (2005) and seriously adopted in this textbook is that “The child is
+the constructor of his/her own knowledge”. The focus in this textbook is
+on experiential learning which is based on both hands on and minds
+on activities.
+
+The introduction of new mathematics syllabus and textbooks should
+be always backed up by a wealth of activities, illustrations and problems
+through which children can play and explore mathematics. There is
+no better guidance than well chosen illustrations that appeal to the
+intuition and focus the imagination and through which the child can
+construct his/her own mathematical knowledge. Suh self- discovery
+leads to a much deeper understanding and a confidence i in the subject,
+which the children can never forget and uponwWhich he/she can build
+further.
+
+The First Standard Mathematics Textbook is designed keeping all
+the above mentioned facts in vidwrand/Algo t the intellectual development
+of children at that age level! Gbnsidtring the point that the children
+are at concrete operation stage ‘during this age, a large store of
+pictures are provided, which r@preent real life objects and situations.
+As mathematics is a very challenging and vibrant subject connected to
+the real world at every levél, these illustrations help children to connect
+mathematics with realKlife situations. They also provide opportunities
+for children to indywlG9 ih challenging and exciting tasks of discovery
+and creativity as wells
+
+Mathematics teaching should be child-centred and also learning-
+centred. It is the responsibility of the teachers to generate interest and
+stimulate enthusiasm in the subject. Teachers are expected to play
+the role of facilitators and create constructive learning environments
+with the help of illustrations suggested in this textbook and many more
+similar to or beyond them.
+
+Hope that the material presented in this textbook will trigger the
+imagination, thinking and reasoning skills in children and support
+them to construct meaningful mathematical knowledge. Constructive
+suggestions for further improvement of this textbook are always
+
+welcome.
+
+===== PAGE 5 =====
+
+Text Book Committee
+
+Dr. Vijaya Kumari G. - Associate Professor, Vijaya Teachers College (CTE),
+4th block, Jayanagar, Bengaluru - 11.
+
+Chairperson:
+
+Members:
+
+Dr. Asha B.V, Principal, Onkar Mal Somani Education Trust, Mysuru.
+
+Sri Mukunda .P - H.M., Sevabharathi Higher Primary School. Tirthahalli,
+Shivamogga District.
+
+Smt. Susheela K.S. - Retd. Teacher, Jayanagara, Bengaluru.
+
+Smt. Deepa Rao M.N, Asst. Teacher, Sri N.K.S. English High School,
+Majestic Circle, Bengaluru..
+
+Sri Nandagopal B.V, Asst. Teacher, Govt. High School, seaihuskur, Bengaluru.
+Sri G.M. Jangi - Artist, DSERT, Bengaluru.
+
+Smt. Saroja .R, Drawing teacher, S any SChool, Berundi.
+
+Scrutinizer : Oe .
+
+Sri N. Kaleshwara Rao, Retd. oe J.P. Nagar, Bengaluru.
+
+Di
+Editorial Board : © YG
+
+Dr. K.S. Sameerasimha - Joint Qecretary, BHS Higher Education Society,
+4th block, Jayanagar, Bengali; T1.
+
+Dr. S. Shivkumar - Profes§oty R.V. Engineering college, Bengaluru.
+
+Translators :
+Smt. Susheela K&) Retd. Teacher, Jayanagara, Bengaluru.
+
+Chief Co-ordinator :
+Prof. G.S. Mudambaditaya, Co-ordinator, Curriculum revision and
+text book preparation, KTBS, Bengaluru.
+
+Chief Advisor :
+
+Sri Nagendra Kumar, Managing Director, KTBS, Bengaluru.
+
+Smt Nagamani, Deputy Director, KTBS, Bengaluru
+Programme Co-ordinator :
+
+Smt. Vijaya Kulkarni, - Assistant Director, KTBS, Bengaluru.
+
+===== PAGE 6 =====
+
+About the Revision of Textbooks
+
+Honourable Chief Minister Sri Siddaramaiah who is also the Finance
+Minister of Karnataka, in his response to the public opinion about the new
+textbooks from standard I to X, announced, in his 2014-15 budget speech of
+constituting an expert-committee, to look into the matter. He also spoke of the
+basic expectations there in, which the textbook experts should follow: “The
+textbooks should aim at inculcating social equality, moral values, development
+of personality, scientific temper, critical acumen, secularism and the sense of
+national commitment”, he said.
+
+Later, for the revision of the textbooks from class I to X, the Department of
+Education constituted twenty seven committees and passed an order on 24-11-
+2014. The committees so constituted were subject and class-wise and were in
+accordance with the standards prescribed. Teachers who afe experts in matters
+of subjects and syllabi were in the committees.
+
+There were already many complaints, and analyses about the textbooks.
+So, a freehand was given in the order dated 24,1)-2014 to the responsible
+committees to examine and review text Gnd’eveh¢d prepare new text and revise
+if necessary. Eventually, a new orderWas passed on 19-9-2015 which also gave
+freedom even to re-write the texthdoks it@ebessary. In the same order, it was
+said that the completely revised Gyoogsdould be put to force from 2017-18
+instead of 2016-17.
+
+Many self inspired individuals? and institutions, listing out the wrong
+information and mistakes thexe jn the text, had sent them to the Education
+Minister and to the Textbook’ Society. They were rectified. Before rectification we
+had exchanged ideas by_atranging debates. Discussions had taken place with
+Primary and SecondarytEducation Teachers’ Associations. Questionnaires were
+administered among teachers to pool up opinions. Separate meetings were held
+with teachers, subject inspectors and DIET Principals. Analytical opinions had
+been collected. To the subject experts of science, social science, mathematics
+and languages, textbooks were sent in advance and later meetings were held for
+discussions. Women associations and science related organistation were also
+invited for discussions. Thus, on the basis of all inputs received from various
+sources, the textbooks have been revised where ever necessary.
+
+Another very important aspect has to be shared here. We constituted three
+expert committees. They were constituted to make suggestions after making
+a comparative study of the texts of science, mathematics and social science
+subjects of central schools (NCERT), along with state textbooks. Thus, the
+state text books have been enriched based on the comparative analysis and
+
+===== PAGE 7 =====
+
+suggestions made by the experts. The state textbooks have been guarded not
+to go lower in standards than the textbooks of central school. Besides, these
+textbooks have been examined along side with the textbooks of Andhra Pradesh,
+Kerala, Tamil Nadu and Maharashtra states.
+
+Another clarification has to be given here. Whatever we have done in the
+committees is only revision, it is not the total preparation of the textbooks.
+Therefore, the structure of the already prepared textbooks have in no way
+been affected or distorted. They have only been revised in the background of
+gender equality, regional representation, national integrity, equality and social
+harmony. While doing so, the curriculum frames of both central and state
+have not been transgressed. Besides, the aspirations of the constitution are
+incorporated carefully. Further, the reviews of the committees were once given
+to higher expert committees for examination and their opinions have been
+inculcated into the textbooks.
+
+Finally, we express our grateful thanks to those who shied i in all those 27
+committees with complete dedication and also to thoseGno served in higher
+committees. At the same time, we thank all the supervising Sfficers of the Textbook
+Society who sincerely worked hard in forming the ¢ Committees and managed to
+see the task reach its logical completion, 5 WO ths ® thankvalll the members of the staff
+who co-operated in this venture. Our seahks ateGiso due to the subject experts
+and to the associations who gave valuable Coton
+
+Ow
+
+Smt. Prema H.M. a Prof. Baraguru Ramachandrappa
+
+Managing Director Chairman-in-Chief
+Karnataka Textbook Societh) Textbook Revision Committee
+Bengaluru. A ~ Bengaluru.
+
+L
+
+===== PAGE 8 =====
+
+| ‘Text BooksiRevisiom@ommitico
+
+Chairman-in-chief.
+
+Prof. Barguru Ramchandrappa,
+
+Chairperson
+Dr. Narasimhamurthy S.K.
+
+Members
+Dr. B.. Chaluvaraju,
+
+Sri. B. K. Vishwanatha Rao,
+Sri. Narasimha murthy G. N.,
+Sri. Shankarmurthy M.V.
+
+Sri. H.N. Subbarao,
+
+Smt. 8.S. Thara,
+
+Smt. Sushma Nagaraj Rao,
+Sri. Shrinath Shastri,
+
+High Power Committee
+Dr. Kashinath Biradar,
+
+aN
+
+Smt. L. Padmavati, ~~
+
+Sri. T. Gangadharaiah,
+
+Chief Advisors
+Smt. Prema H.M.
+
+Sri. H.G. Gangannaswamy
+
+Programme co-ordinator:
+Smt. Vijaya Kulkarni,
+
+State Revision Committee, Karnataka textbooks
+Society (R.), Bengaluru.
+
+Revision Committee
+
+Professor and Chairman, Department
+of Mathematics, Kuvempu University,
+Shankaraghatta-577 451. Shivamogga.
+
+Professor, Department of Mathematics, Bengaluru
+University, Bengaluru.
+
+Rtd., Principal, No.94, "PrashsSthn", 30th Cross,
+BSK 2nd Stage, BengalurdS
+
+‘Beladingalu’ No.23/ 16th éross, Hosalli, Bengaluru.
+Rtd Headmaster, Sarvodaya High-school, Bengaluru.
+HeadnG@ater? Sadvidya High school, N.S.Road,
+
+Mysuru.
+Sl
+
+Cred Govt. High School, Mavattur,
+
+”R. Neat taluk, Mysuru Dist.
+High School Teacher, Govt. Higher Primary School,
+
+<Ranvhagar.
+©! annada Ganak Parishat, Chamrajpete, Bengaluru.
+
+Plot No.7, Gangasiri, Jayanagar,
+
+Kalburgi - 585 105.
+
+Vice-principal, Empress Girls High-school, Tumkur.
+Associate Professor, Department of Mathmetics,
+Govt. women’s college, Kolar.
+
+Managing Director, Karnataka Textbooks Society(R.),
+6th Cross, Malleshwaram, Bengaluru-560 003.
+Deputy Director, Karnataka Textbooks Society(R.),
+6th Cross, Malleshwaram, Bengaluru-560 003.
+
+Asst. Director, Karnataka Textbooks Society(R.),
+6th Cross, Malleshwaram, Bengaluru-560 003.
+
+viii
+
+===== PAGE 9 =====
+
+Foreword
+
+In the pursuit of fostering a healthier and more balanced
+educational journey, we present this initiative aimed at
+reducing the weight of school bags. Education is the
+cornerstone of progress and it is our responsibility to ensure
+that the pursuit ofknowledge is accompanied by the wellbeing
+of students.
+
+Asafirststep, toreduce the burden of heavybags, the School
+Education Department, Government of Karnat@kahas decided
+to print semester-wise textbooks in 2 pags e., Summative
+Assessment 1 and 2. This intervepsion will” help significantly
+in reducing the weight of schogibagsy
+
+This endeavour signin Qi na Xaigm shift, acknowledging
+the strain posed by bulky b&es on students.
+
+40 Manjushree. N. IAS
+S Managing Director
+~~ Karnataka Textbook Society (R.)
+
+===== PAGE 10 =====
+
+ies
+
+LS5U5B3 |
+
+m{ mm pen
+Spatial Understanding
+Solids Arounds Us SY
+
+oe
+Digits (1-9) %) > 25-62
+Qe &
+Oe
+63-66
+
+Number 10 86-98
+
+Number 11 to 20 104-118
+
+ee
+Addition VO not more than 9) 67-77
+
+===== PAGE 11 =====
+
+LESSON-1
+
+Spatial Understanding
+
+After studying this unit, you can
+
+= use the vocabulary of spatial relationship such
+as, top-bottom, on-under, inside-outside,
+above-below, near-far, before-after.
+
+Bird is sitting on
+the top of the tree.
+
+
+===== PAGE 12 =====
+
+Monkey is sitting at the top
+of the pillar.
+
+Milk is at the bottom of
+the glass.
+
+===== PAGE 13 =====
+
+Hole is at the bottom
+of the pot.
+
+Flower is at the top.
+Pot is at the bottom
+
+Tick (W) the pot at the
+bottom.
+
+===== PAGE 14 =====
+
+v) the sack
+
+(
+at the top.
+Colour the apple at the
+
+top.
+
+Tick
+
+===== PAGE 15 =====
+
+Television is on the
+table.
+
+Photograph is on the wall. ||
+
+
+===== PAGE 16 =====
+
+
+===== PAGE 17 =====
+
+Tick (Vv) the vase on the
+table.
+
+Colour the larips under
+the staircases
+
+Tick (W) the cat under
+the cot.
+
+
+===== PAGE 18 =====
+
+Inside-Outside
+
+Fruits are inside the basket.
+Leaves are outside the basket.
+
+Mother is iSite the house.
+Father (Seutside the house.
+
+Chickens are inside thé. LL, SS a
+basket. 6 ALT
+Ss - te gy) |
+
+Tick (W) the dog inside
+the kennel.
+
+
+===== PAGE 19 =====
+
+Tick (W) the flowerpot
+inside the house.
+
+
+===== PAGE 20 =====
+
+Above - Below
+
+Eyes are below the eyebrows.
+Mouth is below the nose.
+Nose is above the mouth.
+Eyebrows are above the eyes.
+
+IK Dis above the table.
+Noe
+
+able is below the lamp.
+
+A circus artist is holding
+the rod above his head.
+
+A girl is watching from
+below.
+
+===== PAGE 21 =====
+
+Tick (“)the bird flying
+above the tree.
+
+Colour the ball above
+the head of the Joker.
+
+Tick (W) the bird flying
+below the kite.
+
+Tick (VW) the butterfly
+below the flower.
+
+
+===== PAGE 22 =====
+
+Mother is near the child.
+Moon is far away from the child.
+
+S
+SF
+
+\ AD SRavi is standing
+C= Q near the swing.
+
+. . Ss
+Mary is standingfar
+
+from the swing.
+
+Bird is near the tree.
+Sheep is far from the tree.
+
+Sheep is near the pond.
+Bird is far from the pond.
+
+
+===== PAGE 23 =====
+
+Colour the deer
+near the pond.
+
+Ns Stour the butterfly far
+irom the flower.
+
+ee
+
+A boy is playing with 2 cars. Colour
+the car near him green and the car
+far from him blue.
+
+
+===== PAGE 24 =====
+
+Before - After
+
+Candle before lighting. Candle after lighting.
+
+Wash the mango before
+eating.
+
+Eat the mango after
+washing.
+
+
+===== PAGE 25 =====
+
+Tick (W) the activity that comes before.
+
+
+===== PAGE 26 =====
+
+LESSON-2
+
+Solids Around Us
+
+After studying this unit, you can
+
+® sort and classify objects based on
+their shapes.
+
+® observe and explain how the shapes
+affect the movement of objects like
+rolling and sliding.
+
+identify two dimension flat objects
+with shapes such as square, triangle,
+rectangle and circle.
+
+® draw free hand figures of triangles,
+rectangles, squares and circles.
+
+
+===== PAGE 27 =====
+
+Objects of the same shape can be grouped. Observe the
+following.
+
+
+===== PAGE 28 =====
+
+Objects of the same shape can be grouped. Observe the fol-
+lowing. Match the objects of same shape.
+
+Sortin
+
+Colour the same shapes, with
+
+
+===== PAGE 29 =====
+
+Movement of objects
+
+~ Rolling a _ Sliding
+
+Tick (Vv) the object that rolls.
+
+
+===== PAGE 30 =====
+
+Observe the shape of top surface of the given objects.
+
+(yA ON Oe 2
+
+oe ee eT ETT TILT
+- : i ahah
+
+Objects of the same shape nave been grouped. Observe them.
+
+av
+
+
+===== PAGE 31 =====
+
+ee ee TTT WIULUILLL LUT
+- : ay aia:
+
+shape.
+
+
+===== PAGE 32 =====
+
+Colour the different shapes by different colours.
+
+1)
+
+2)
+
+===== PAGE 33 =====
+
+Observe the shapes given below and their names. Repeat
+the names.
+
+OO 4
+
+Circle Triangle
+
+—
+
+Rectangle e? Sy Square
+
+ase
+
+Colour O with red, SiigiSreen ; L_] with yellow,
+|] with brown. SS
+
+
+===== PAGE 34 =====
+
+Join the dots and complete the picture.
+
+co aN A
+/ \ / \
+\ / / \
+No ZN
+Circle Triangle
+a |
+a 7 |
+
+===== PAGE 35 =====
+
+LESSON-3
+
+Digits (1-9)
+
+After studying this unit, you can
+® match the objects having equal number.
+
+= identify more-less.
+
+* count objects from 1 to 4.
+
+© identify, read and write numbers from 1 to 4.
+
+® identify and write before and after numbef,)
+WV
+
+Observe the trees, birds, ants, @alloons, ducks,
+
+children ........ in the picture given\below. How many of
+them are there ?
+
+Let us learn about this. \~)
+
+
+===== PAGE 36 =====
+
+Match as shown.
+
+
+===== PAGE 37 =====
+
+-Less
+
+More
+
+Look at the pictures given below. Tick (vw) the part which
+
+has more.
+
+Example :
+
+QS
+
+S
+98S
+
+e
+S
+
+
+===== PAGE 38 =====
+
+has less.
+
+Look at the pictures given below. Tick (v) the part which
+Example
+
+
+===== PAGE 39 =====
+
+things that are one in number.
+
+name the
+
+NUMBERS
+ONE
+
+In this picture,
+
+===== PAGE 40 =====
+
+TWO
+
+
+===== PAGE 41 =====
+
+THREE
+
+Y
+
+ings\that are three in number.
+
+h
+
+In this picture, name “OS
+&
+
+
+===== PAGE 42 =====
+
+
+===== PAGE 43 =====
+
+In this picture, name e@enings that are five in number.
+
+Tae eea\ Aer
+cA ios a3)
+
+f ]
+Ses 8 nos ANG as
+Zan Za
+iE SUG) E é
+
+
+===== PAGE 44 =====
+
+Identify the groups having equal number of objects. Match
+as shown.
+
+
+===== PAGE 45 =====
+
+Look at the number and read.
+
+One
+
+Vis) 7 mee
+QUA! WA a ey ee
+"oo aa _ ) Viva
+
+1 Sun 1 Bird
+
+
+===== PAGE 46 =====
+
+Look at the number and read.
+
+2 Bird ¢ ZO 2 Wheels 2 Dogs
+
+Join the dots and complste the number. Write the number in the boxes.
+
+
+===== PAGE 47 =====
+
+Look at the number and read.
+
+
+===== PAGE 48 =====
+
+Look at the number and read.
+
+4
+
+VXSsels L, Tumblers L. Plates
+
+Join the dots and cofaplete the number. Write the number in the boxes.
+
+oa
+=>
+
+
+===== PAGE 49 =====
+
+Look at the number and read.
+
+Bs £ =
+SS oe
+5 Cars
+
+L |
+Too! GI foo lo 9 101 ped
+sy a
+
+===== PAGE 50 =====
+
+Count and write.
+
+ee ee
+
+BS
+Feral
+
+
+===== PAGE 51 =====
+
+SIX
+
+
+===== PAGE 52 =====
+
+
+===== PAGE 53 =====
+
+
+===== PAGE 54 =====
+
+CNIAXY
+Sb AO as
+| RO :
+
+===== PAGE 55 =====
+
+Match the groups having equal number of objects as
+shown.
+
+POGOe
+POGOe
+
+
+===== PAGE 56 =====
+
+Look at the number and read.
+
+1
+"Et"
+
+Ak. A. MS Pix
+ep Vp Grp <p
+
+Ay, : 4 ty,
+
+GR
+A) Oe)
+(VQ ©
+
+Ci:
+<O
+
+3
+
+
+===== PAGE 57 =====
+
+Look at the number and read.
+
+7 Jugs A 7 Flower pots
+
+La
+
+Join the dots and complete the number. Write the number in the boxes.
+
+
+===== PAGE 58 =====
+
+Look at the number and read.
+
+8 Children O 8 Plates 8 Buckets
+
+Join the dots and complste the number. Write the number in the boxes.
+
+c=
+
+
+===== PAGE 59 =====
+
+Look at the number and read.
+
+4 Mangoes
+
+9)
+
+a)
+
+éte the number. Write the number in the boxes.
+
+ots and compl
+
+d
+
+Join the
+
+
+===== PAGE 60 =====
+
+Look at this picture, Count the different things.
+
+aha
+
+ae ae
+
+‘i
+Ne
+-_ Wilew
+
+
+===== PAGE 61 =====
+
+Come, Let us count.
+
+One one one
+One red apple
+Is | on the table.
+
+Two two two
+Red apples are two
+Loo Je With me and you.
+T hree three three
+
+Three red apples are
+Hanging from the finger.
+
+Four four fours”
+
+aa F d apie
+eos\ Four sed apples
+a Pla ed inG@ basket.
+Five five fivet~ vy oO
+Five red ABPies |
+
+Pick up any<epple.
+
+‘Se SIX SIX
+Apples are six
+Inside the sack.
+
+Sen seven seven
+Apples are seven
+
+No apple is thrown. “
+Eight eight eight
+Apples are eight
+Be ready to eat.
+
+Nine nine nine
+Apples are nine
+Taste is very fine.
+
+
+===== PAGE 62 =====
+
+Number Buntings
+
+Look at the numbers written in order. Read them.
+
+
+===== PAGE 63 =====
+
+Count and write.
+
+pL PET Ter Ta
+
+===== PAGE 64 =====
+
+Count and write as shown.
+
+
+===== PAGE 65 =====
+
+Read the numbers. Draw as many pictures as the number.
+
+© 4elee_ Lt Tt
+Als} |i} ttt it
+Tis} itt tye
+
+Ann
+
+K
+“A20URRE EEE
+OT] TT Tt tit te
+olay tT ttt ti
+
+===== PAGE 66 =====
+
+Join the dots in order and colour the picture.
+
+
+===== PAGE 67 =====
+
+Count and write the number. Colour the objects of the
+group which has more.
+
+
+===== PAGE 68 =====
+
+Draw pictures to make both the groups equal. Write the
+
+number.
+
+
+===== PAGE 69 =====
+
+Observe the numbers given in each strip. Circle the big
+
+number.
+
+N | |<
+00 | |Ln*
+
+)| [ov | [en
+oy WO] |
+
+£ la] fin
+| lov
+
+a
+
+g
+
+a
+
+FS
+
+:
+
+0
+
+he
+% ¢
+%», 3
+¢ -
+12]
+ooh
+
+6
+on
+en
+
+1. i
+
+VY
+
+Observe the numbers give)
+
+number.
+
+I
+
+a
+
+x
+alelales
+ae
+
+
+===== PAGE 70 =====
+
+To find the next number of a given number.
+
+
+===== PAGE 71 =====
+
+Read the number in each strip and write its next number
+in the space provided.
+
+
+===== PAGE 72 =====
+
+In each number strip, write the before number of the
+given number in the space provided.
+
+6) L_J.8
+| jo!
+
+Some numbers are given below. Match each of them with
+the number that comes after as shown.
+
+i.
+se
+
+2)
+
+Fill in the missing numbers.
+
+
+===== PAGE 73 =====
+
+LESSON-4
+
+Zero
+
+After studying this unit, you can
+
+® develop the concept of zero.
+
+Look at the pictures. Count the number of monkeys
+dangling from the wire.
+
+There are no monkeys dangling from the wire so,
+number of monkeys dangling form the wire is
+"Zero" (0)
+
+===== PAGE 74 =====
+
+How many children are playing with skipping rope in
+each picture ?
+
+No one is skipping. So,
+the number” of children
+skippins the rope is
+
+QYZERO (0).
+
+There are no fruits in the basket. So, number of fruits in
+the basket is 'Zero' (0).
+
+There is no one ; 'there is nothing’ these terms are
+represented by 'zero'. Zero is written as 'O'.
+
+
+===== PAGE 75 =====
+
+There are no
+monkeys dangling
+from the wire.
+
+So, number of
+monkeys dangling
+from the wire is ZERO.
+
+There are no fruits
+in the basket.
+
+So, number of frufits
+in the basket JS5
+
+\wear ays
+Dic&X no
+
+chéolates in the
+ary
+
+soo, number of
+chocolates in the jar
+is ZERO.
+
+There are no flowers
+in the plant.
+
+So, the number of
+flowers in the plant
+is ZERO.
+
+
+===== PAGE 76 =====
+
+Trace and write.
+
+Look at the picture. Write the corréet number in
+
+the given space.
+
+Tortoises []
+
+Birds [|
+
+| |
+Pencils I
+Pens [ ]
+
+
+===== PAGE 77 =====
+
+LESSON-5S
+
+Addition (sum not more than 9)
+
+After studying this lesson you can
+* add using objects and pictures.
+® identify and use the symbols '+' and '=
+
+One more rabbit j joins
+Making them two.
+
+wee Qiking them three.
+OY Three rabbits are ready
+For a party.
+
+One morefedmes in
+Making them four.
+Four little rabbits are
+Now ready to race.
+
+One more enters
+Making them five.
+
+
+===== PAGE 78 =====
+
+Process of Addition :
+
+
+===== PAGE 79 =====
+
+
+===== PAGE 80 =====
+
+Sign for 'Addition' and 'Equal'.
+
+Observe the pictures.
+How many fruits are there?
+
+and make [6]
+
+We write this addition as follows.
+
+4+2=6
+Look at the signs. YS
+
+‘+? means 'Add' Read as 'Plus'. x
+
+‘=’ means 'is equal to’.
+Say and write (draw).
+
+Look at the example. Do as directed. Put [_| to +, and
+C) to = as shown.
+
+Example : LE] ©
++ + => + +
+
+Il
++
++
+
+===== PAGE 81 =====
+
+How many altogether ?
+
+
+===== PAGE 82 =====
+
+How many altogether ?
+
+
+===== PAGE 83 =====
+
+How many altogether ?
+
+
+===== PAGE 84 =====
+
+How many altogether ?
+
+a
+ww
+
+ISN
+O
+KA)
+ANd
+4awN Ka N
+
+
+===== PAGE 85 =====
+
+Addition
+
+Y me
+© _
+Observe the addition property Complete the remaining.
+X@)
+6+ 1 =] 4+ 4=[8]
+1+ 6=[7] 5 + 3 =[8]
+4+3-[)] 34+ 5=[]
+3+4-[] 6+ 2=[ |
+2+6-0
+2+5-T]
+1+ 7=[ |
+5+ 2-L] 7+ 1-7
+
+===== PAGE 86 =====
+
+Add
+
+Feel AS) ee Ae
+we nou nooo
+
+[|
+4,
+4,
+6
+
+[|
+
+| |
+
+| |
+
+[|
+
+[|
+
+oe © se + 4 + + + + + +
+oY
+
++ + +
+
+Oo Oo 0 a tS | | L | 6 + Mm © &
+
+SOE |\QoO8 we|IEee
+; ae il il il il
+a + [| | o of] of] o m7 © ©
+
++ + + +
+
+sere |oe ee |e e(/OOO0
+
++
++
+
+===== PAGE 87 =====
+
+Add and Match
+
+
+===== PAGE 88 =====
+
+LESSON-6
+
+Subtraction
+
+After studying this unit, you can
+
+® subtract using objects and pictures
+
+® identify and use the symbol —'
+
+Look at the following :
+
+WS < /
+
+& S
+ASP
+
+Left
+
+
+===== PAGE 89 =====
+
+Sign for ‘Subtraction’
+Observe the pictures :
+
+Out of 4 balloons, one bursts. How many are left ?
+
+From on takeaway [7] [1] den Si left
+
+We write this nnn’ falldws.
+
+4-1-3 Ov
+
+Observe the sign —
+‘—’ means ‘Subtract; Read as ‘minus’ and we
+already know ‘= " meays ‘is equal to’
+
+Say and Write:
+
+Put [| for +, /\ for = and C) for —
+Example : A C)
+
+$e = $+ oe we + EH HS =
+
+===== PAGE 90 =====
+
+| | Takeaway is equal to
+
+is equal to
+
+
+===== PAGE 91 =====
+
+How many shirts are there ? Take away shirts with flower
+prints on them. How many left ?
+
+
+===== PAGE 92 =====
+
+Subtract
+
+g
+
+_ [0] _
+
+There are 3 flowersg* Gd body takes it, 3 — 0
+&
+
+3.
+
+- [oJ =
+
+5 Ducks floating. No duck moves away, 5 - 0 = 5.
+
+===== PAGE 93 =====
+
+Take away the coloured objects.
+
+Example :
+
+9.0.9.0 & i a
+
+oe oe 2 Le PY
+SERRE AO
+
+
+===== PAGE 94 =====
+
+‘o>’ “J
+
+Subtract
+
+Subtract
+
+S
+SF
+
+===== PAGE 95 =====
+
+Subtract and match as shown.
+
+7-2 8 8
+4-1 2
+8-5 a
+3-1 5 7
+6-5 3 6
+
+JU UU
+[s]
+| Le] lel LY LI lel L*
+
+7
+
+4
+O
+4
+4
+
+===== PAGE 96 =====
+
+LESSON-7
+
+Number 10
+
+After studying this unit, you can
+® identify and write the number 10.
+
+* count the objects using numbers.
+
+Follow the instruction :-
+
+Count the Show your fingers Write the
+marbles and say the number
+in the bowl. number
+
+
+===== PAGE 97 =====
+
+
+===== PAGE 98 =====
+
+Put one more marble into the bowl.
+
+There are TENSnarbles.
+
+TEN is written as
+
+===== PAGE 99 =====
+
+Count the roses in the tray and write the number in the box.
+
+n
+o
+n
+Oo
+uw
+
+There are [
+
+There are TEN roses.
+
+TEN is written as
+
+TEN is a number.
+
+The next number of
+
+
+===== PAGE 100 =====
+
+Count the beads in each necklace and write the missing
+numbers.
+
+the next
+number?
+
+These are single
+digit numbers
+
+‘> The numeral (symbol) for} | | !
+number TEN is 10. | Oo
+
++ There are two digits in the
+number 10.
+
++ They are 0 and 1.
+
+¢ 10 is a two digit number. Jyis double digit number
+
+
+===== PAGE 101 =====
+
+Practise yourself :
+
+Write the number 10 in the given boxes.
+
+
+===== PAGE 102 =====
+
+Count the objects in each box and write the number in the
+given space.
+
+
+===== PAGE 103 =====
+
+Put (VW) mark for the sugarcane which has TEN parts. Put
+(ss) mark for the sugarcane which does not have TEN parts.
+
+dS NS
+ey, =>
+Oe Rese eee
+WN Ms
+
+Sve Read)
+
+Put (v) for the cocongy, tree/which has TEN leaves.
+Put (s) for the coconut trée*which does not have TEN leaves.
+
+
+===== PAGE 104 =====
+
+Count and circle around 10 objects as shown.
+
+
+===== PAGE 105 =====
+
+
+===== PAGE 106 =====
+
+Draw similar figure or figures to make them TEN figures in
+each box.
+
+
+===== PAGE 107 =====
+
+“TEN in many ways”
+
+Can you count my eggs ?P
+
+
+===== PAGE 108 =====
+
+Count the objects in the two groups. Write the numbers.
+
+
+===== PAGE 109 =====
+
+LESSON-8
+
+Units and Tens
+
+After studying this unit, you can
+® form groups of tens and units in a collection.
+@ use the terms - tens and units.
+
+H7G3A4
+
+® represent groups of tens and units through
+pictures.
+
+Count the apples. Write the number of apples in the box.
+
+Each apple is a unit
+
+Write the number of Units in the given box.
+
+
+===== PAGE 110 =====
+
+1 unit 1 unit 1 1 1 unit
+
+ron -- NOTE :
+
+Every object you
+
+count is ONE UNIT.
+
+10 units make a
+group of 1 ten.
+
+100
+
+===== PAGE 111 =====
+
+Count and circle TEN objects. Write the number of
+round up objects and the remaining objects as shown.
+
+Objects round up |/remaining
+objects | objects
+
+q iT
+a
+
+SB
+GER
+
+Ge
+
+
+===== PAGE 112 =====
+
+\v
+
+an a) jh) ee
+
+vy
+
+'
+
+{SANS E |
+See) eS Se
+
+n
+
+Ss
+
+1 ms
+a
+
+EZ
+
+g
+
+EEE
+
+oF
+
+of
+
+
+===== PAGE 113 =====
+
+
+===== PAGE 114 =====
+
+LESSON-9
+
+Numbers - 11 to 20
+
+After studying this unit, you can
+
+@ write the numbers from 11 to 20.
+® identify and write before, after and
+between numbers (upto 20).
+
+Count the objects and write the numbers.
+cnn Sa
+
+
+===== PAGE 115 =====
+
+
+===== PAGE 116 =====
+
+Lek
+
+SS oO A AS
+
+®®@WPBWAO
+A
+
+===== PAGE 117 =====
+
+
+===== PAGE 118 =====
+
+
+===== PAGE 119 =====
+
+Read and write the numbers in the boxes.
+
+‘ol | | ET
+
+TT Rs
+
+| | | Pal | tT |
+a “Ry,
+
+||| Paget tt | Wt
+
+E
+©
+al
+
+===== PAGE 120 =====
+
+Look at the picture and
+write the missing numbers.
+
+
+===== PAGE 121 =====
+
+After, Before and In-between number.
+
+Write the number which comes after.
+
+
+===== PAGE 122 =====
+
+Write the number which comes before.
+
+112
+
+===== PAGE 123 =====
+
+Write the number which comes in between.
+
+113
+
+===== PAGE 124 =====
+
+Colour the leaf with the bigger number in each pair.
+
+
+===== PAGE 125 =====
+
+| Count the given objects. Compare the number of |
+objects and the number given against the group. Put '
+v' if they are same, put 'x' if they are not same.
+
+Example :
+
+Se74 Geos)
+
+
+===== PAGE 126 =====
+
+Group of tens and units
+
+Model
+
+|
+Read the number
+
+Split the number
+into TENs and
+
+UNITS
+
+Draw the objects
+
+Split the number
+into TENs and
+
+UNITS
+
+Draw TEN objects Draw Unit objects (Single)
+
+116
+
+===== PAGE 127 =====
+
+NOTE
+
+SY
+
+===== PAGE 128 =====
+
+NOTE
+
+SY
+
