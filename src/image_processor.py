@@ -55,16 +55,16 @@ def preprocess_image(pil_image):
     gray = convert_to_grayscale(cv_image)
     logger.debug("  - Converted to grayscale")
 
-    thresholded = apply_adaptive_threshold(gray)
-    logger.debug("  - Applied adaptive threshold")
-
-    denoised = remove_noise(thresholded)
+    denoised = remove_noise(gray)
     logger.debug("  - Removed noise")
 
     sharpened = sharpen_image(denoised)
     logger.debug("  - Applied sharpening")
 
-    result_pil = cv_to_pil(sharpened)
+    thresholded = apply_adaptive_threshold(sharpened)
+    logger.debug("  - Applied adaptive threshold")
+
+    result_pil = cv_to_pil(thresholded)
     logger.debug("Image preprocessing complete")
 
     return result_pil

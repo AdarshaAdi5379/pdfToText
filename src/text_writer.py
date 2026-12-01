@@ -42,15 +42,21 @@ def format_page_text(page_num, text):
     return f"{marker}{text}\n"
 
 
-def write_full_output(results, output_path):
+def write_full_output(results, output_path, total_pages=None):
     ensure_output_dir(output_path)
 
-    sorted_results = sorted(results, key=lambda x: x[0])
+    text_by_page = {page_num: text for page_num, text in results}
+
+    if total_pages is None:
+        total_pages = max(text_by_page, default=0)
 
     with open(output_path, "w", encoding="utf-8") as f:
-        for page_num, text in sorted_results:
-            page_text = format_page_text(page_num, text)
-            f.write(page_text)
+        for page_num in range(1, total_pages + 1):
+            text = text_by_page.get(page_num)
+            if text is None:
+                f.write(f"{create_page_marker(page_num)}[OCR FAILED]\n\n")
+            else:
+                f.write(format_page_text(page_num, text))
 
     logger.info(f"Full output written to {output_path}")
 

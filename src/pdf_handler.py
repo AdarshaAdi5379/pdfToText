@@ -1,5 +1,6 @@
 import os
-from pdf2image import convert_from_path
+from pdf2image import convert_from_path, pdfinfo_from_path
+from pdf2image.exceptions import PDFPageCountError, PDFSyntaxError
 from src.logger import get_logger
 
 logger = get_logger()
@@ -12,31 +13,28 @@ def validate_pdf(pdf_path):
     if not pdf_path.lower().endswith(".pdf"):
         raise ValueError(f"File is not a PDF: {pdf_path}")
 
+    try:
+        pdfinfo_from_path(pdf_path)
+    except (PDFPageCountError, PDFSyntaxError) as e:
+        raise ValueError(f"File is not a readable PDF: {pdf_path} ({e})")
+
     logger.info(f"PDF file validated: {pdf_path}")
     return True
 
 
-def get_page_count(pdf_path, dpi=300):
+def get_page_count(pdf_path):
     try:
-        pages = convert_from_path(pdf_path, dpi=dpi, first_page=1, last_page=1)
-        return len(pages)
-    except Exception as e:
+        return pdfinfo_from_path(pdf_path)["Pages"]
+    except (PDFPageCountError, PDFSyntaxError) as e:
         logger.error(f"Failed to get page count: {e}")
-        raise
+        raise ValueError(f"Could not read page count from PDF: {pdf_path} ({e})")
 
 
-def convert_pdf_to_images(pdf_path, dpi=300):
-    validate_pdf(pdf_path)
-
-    logger.info(f"Converting PDF to images at {dpi} DPI...")
-
-    try:
-        pages = convert_from_path(pdf_path, dpi=dpi)
-        logger.info(f"Converted {len(pages)} pages to images")
-        return pages
-    except Exception as e:
-        logger.error(f"Failed to convert PDF: {e}")
-        raise
+def render_page(pdf_path, page_num, dpi=300):
+    pages = convert_from_path(
+        pdf_path, dpi=dpi, first_page=page_num, last_page=page_num
+    )
+    return pages[0]
 
 
 def save_page_image(pil_image, output_dir, page_num, prefix="original"):

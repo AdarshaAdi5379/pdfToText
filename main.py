@@ -1,21 +1,14 @@
 import argparse
 import os
-import gc
 import time
-from concurrent.futures import ThreadPoolExecutor, as_completed
 from tqdm import tqdm
 
 import config
-from src.logger import setup_logger, get_logger
-from src.pdf_handler import (
-    validate_pdf,
-    convert_pdf_to_images,
-    get_page_count,
-    save_page_image,
-)
-from src.image_processor import preprocess_image
-from src.ocr_engine import extract_text_from_image, validate_tesseract
-from src.text_writer import write_full_output
+from src.logger import setup_logger
+from src.pdf_handler import validate_pdf, get_page_count
+from src.ocr_engine import validate_tesseract
+from src.converter import ocr_pdf
+from src.exporters import build_pages, export, SUPPORTED_FORMATS
 
 
 def parse_args():
@@ -38,10 +31,17 @@ def parse_args():
         help="DPI for PDF conversion (default: 300)",
     )
     parser.add_argument(
+        "--format",
+        type=str,
+        choices=SUPPORTED_FORMATS,
+        default="txt",
+        help="Output format (default: txt)",
+    )
+    parser.add_argument(
         "--output",
         type=str,
-        default=config.DEFAULT_OUTPUT,
-        help="Output text file path (default: output/full_text.txt)",
+        default=None,
+        help="Output file path (default: output/full_text.<format>)",
     )
     parser.add_argument(
         "--save-images",
@@ -57,32 +57,6 @@ def parse_args():
     return parser.parse_args()
 
 
-def process_page(args_tuple):
-    page_num, pil_image, lang, save_images, original_dir, preprocessed_dir = args_tuple
-
-    try:
-        if save_images:
-            save_page_image(pil_image, original_dir, page_num, prefix="original")
-
-        preprocessed = preprocess_image(pil_image)
-
-        if save_images:
-            save_page_image(
-                preprocessed, preprocessed_dir, page_num, prefix="preprocessed"
-            )
-
-        text = extract_text_from_image(preprocessed, lang=lang)
-
-        del pil_image
-        del preprocessed
-        gc.collect()
-
-        return (page_num, text, None)
-
-    except Exception as e:
-        return (page_num, "", str(e))
-
-
 def main():
     args = parse_args()
 
@@ -95,73 +69,55 @@ def main():
 
     try:
         validate_pdf(args.pdf)
+        total_pages = get_page_count(args.pdf)
     except (FileNotFoundError, ValueError) as e:
         logger.error(str(e))
         return
 
-    total_pages = get_page_count(args.pdf, dpi=args.dpi)
+    output_path = args.output or f"output/full_text.{args.format}"
+
     logger.info(f"Total pages: {total_pages}")
     logger.info(f"Workers: {args.workers}")
     logger.info(f"Language: {args.lang}, DPI: {args.dpi}")
-
-    os.makedirs("output/pages/original", exist_ok=True)
-    os.makedirs("output/pages/preprocessed", exist_ok=True)
-
-    logger.info("Converting PDF pages to images...")
-    start_time = time.time()
-    pages = convert_pdf_to_images(args.pdf, dpi=args.dpi)
-    convert_time = time.time() - start_time
-    logger.info(f"PDF conversion completed in {convert_time:.2f}s")
+    logger.info(f"Output: {output_path} ({args.format})")
 
     original_dir = "output/pages/original"
     preprocessed_dir = "output/pages/preprocessed"
+    if args.save_images:
+        os.makedirs(original_dir, exist_ok=True)
+        os.makedirs(preprocessed_dir, exist_ok=True)
 
     logger.info(f"Processing {total_pages} pages with {args.workers} workers...")
-
-    task_args = [
-        (
-            idx + 1,
-            pages[idx],
-            args.lang,
-            args.save_images,
-            original_dir,
-            preprocessed_dir,
-        )
-        for idx in range(len(pages))
-    ]
-
-    results = []
-    failed_count = 0
-
     start_time = time.time()
 
-    with ThreadPoolExecutor(max_workers=args.workers) as executor:
-        futures = {executor.submit(process_page, task): task[0] for task in task_args}
-
-        with tqdm(total=total_pages, desc="Processing pages", unit="page") as pbar:
-            for future in as_completed(futures):
-                page_num, text, error = future.result()
-
-                if error:
-                    logger.error(f"Page {page_num} failed: {error}")
-                    failed_count += 1
-                else:
-                    results.append((page_num, text))
-
-                pbar.update(1)
+    with tqdm(total=total_pages, desc="Processing pages", unit="page") as pbar:
+        results, total_pages = ocr_pdf(
+            args.pdf,
+            dpi=args.dpi,
+            lang=args.lang,
+            workers=args.workers,
+            save_images=args.save_images,
+            original_dir=original_dir,
+            preprocessed_dir=preprocessed_dir,
+            total_pages=total_pages,
+            progress_callback=lambda done, total: pbar.update(1),
+        )
 
     process_time = time.time() - start_time
 
-    logger.info(f"Writing output to {args.output}...")
-    write_full_output(results, args.output)
+    logger.info(f"Writing output to {output_path}...")
+    pages = build_pages(results, total_pages)
+    export(pages, output_path, fmt=args.format)
 
     success_count = len(results)
     logger.info(
         f"OCR complete. {success_count}/{total_pages} pages processed successfully in {process_time:.2f}s"
     )
 
-    if failed_count > 0:
-        logger.warning(f"{failed_count} page(s) failed. Check log for details.")
+    if success_count < total_pages:
+        logger.warning(
+            f"{total_pages - success_count} page(s) failed. Check log for details."
+        )
 
 
 if __name__ == "__main__":

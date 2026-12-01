@@ -1,8 +1,8 @@
 from src.logger import setup_logger, get_logger
 from src.pdf_handler import (
     validate_pdf,
-    convert_pdf_to_images,
     get_page_count,
+    render_page,
     save_page_image,
 )
 from src.image_processor import preprocess_image, preprocess_batch
@@ -13,8 +13,8 @@ __all__ = [
     "setup_logger",
     "get_logger",
     "validate_pdf",
-    "convert_pdf_to_images",
     "get_page_count",
+    "render_page",
     "save_page_image",
     "preprocess_image",
     "preprocess_batch",

@@ -5,6 +5,8 @@ A fully offline Python tool that extracts readable text from scanned PDF textboo
 ## Features
 
 - **Fully Offline** - No internet or cloud APIs required
+- **Multiple Output Formats** - `.txt`, `.md`, `.html`, `.json`, `.docx`
+- **Desktop GUI** - Pick a PDF, convert, view all text, copy all or a selection (`gui.py`)
 - **Multi-threaded Processing** - Concurrent page processing for faster results
 - **Image Preprocessing** - OpenCV pipeline for improved OCR accuracy
 - **Progress Display** - Real-time progress with tqdm
@@ -97,6 +99,24 @@ pip install -r requirements.txt
 python main.py --pdf textbook.pdf
 ```
 
+### Desktop GUI
+
+```bash
+python gui.py
+```
+
+A window lets you pick a PDF, choose the output format, convert, then **view all
+extracted text**, **Copy All**, **Copy Selection**, or **Save As** in the chosen format.
+
+### Choose Output Format
+
+```bash
+python main.py --pdf textbook.pdf --format md      # -> output/full_text.md
+python main.py --pdf textbook.pdf --format docx    # -> output/full_text.docx
+```
+
+Supported formats: `txt`, `md`, `html`, `json`, `docx`.
+
 ### Full Options
 
 ```bash
@@ -116,7 +136,8 @@ python main.py \
 | `--pdf` | string | (required) | Path to input PDF file |
 | `--lang` | string | `eng` | OCR language code |
 | `--dpi` | integer | `300` | Resolution for PDF conversion |
-| `--output` | string | `output/full_text.txt` | Output text file path |
+| `--format` | choice | `txt` | Output format: `txt`, `md`, `html`, `json`, `docx` |
+| `--output` | string | `output/full_text.<format>` | Output file path |
 | `--save-images` | flag | disabled | Save page images (original + preprocessed) |
 | `--workers` | integer | CPU cores - 1 | Number of worker threads |
 
@@ -194,6 +215,7 @@ pytesseract
 opencv-python
 Pillow
 tqdm
+python-docx
 ```
 
 ## License
